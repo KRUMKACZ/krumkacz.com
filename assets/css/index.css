@@ -1,5 +1,5 @@
 body {
-    font-family: 'Montserrat', sans-serif;
+    font-family: "Montserrat", sans-serif;
     font-size: 1rem;
     min-height: 100vh;
     margin: 0;
@@ -8,7 +8,6 @@ body {
     flex-direction: column;
     justify-content: space-between;
     font-weight: 300;
-
 }
 
 html {
@@ -22,7 +21,6 @@ html {
     width: 100%;
     margin: 0 auto;
 }
-
 
 /* MAIN BLOCK*/
 .banner-full {
@@ -44,45 +42,42 @@ html {
     height: 100%;
     background-image: url(../images/mask.png);
     /* background: rgba(29, 38, 45, 0.5);*/
-    content: '';
+    content: "";
 }
 
 /* Typewriter */
 .typewriter {
-    letter-spacing: .20em;
+    letter-spacing: 0.2em;
 }
 
 .typewriter h1 {
     font-size: 2.5em;
     overflow: hidden;
-    border-right: .15em solid azure;
+    border-right: 0.15em solid azure;
     white-space: nowrap;
     margin: 0 auto;
-    letter-spacing: .10em;
-    animation:
-        typing 3s steps(35, end),
-        caret .6s step-end infinite;
+    letter-spacing: 0.1em;
+    animation: typing 3s steps(35, end), caret 0.6s step-end infinite;
 }
 
 @keyframes typing {
     from {
-        width: 0
+        width: 0;
     }
 
     to {
-        width: 100%
+        width: 100%;
     }
 }
 
 @keyframes caret {
-
     from,
     to {
-        border-color: transparent
+        border-color: transparent;
     }
 
     50% {
-        border-color: azure
+        border-color: azure;
     }
 }
 
@@ -129,7 +124,7 @@ html {
 
 .section-title {
     width: 95%;
-    background-color: #F6F8FA;
+    background-color: #f6f8fa;
     border-left: 50px solid #e7077bf5;
     margin: 10px 0px 50px 0px;
 }
@@ -140,7 +135,6 @@ html {
 }
 
 /* MAIN BLOCK*/
-
 
 /* CONTENT*/
 
@@ -162,7 +156,6 @@ html {
 
 /* time - oders */
 
-
 /* featured - collection */
 
 .featured-collection {
@@ -178,7 +171,6 @@ html {
 }
 
 /* featured - collection */
-
 
 /* gallery */
 
@@ -241,7 +233,6 @@ html {
 }
 
 .gallery__block:hover .data_collection {
-
     color: white;
     transition: 1s;
     opacity: 1;
@@ -250,7 +241,6 @@ html {
 
 /* gallery */
 
-
 /* video */
 .video-conteiner {
     height: 600px;
@@ -258,75 +248,332 @@ html {
     margin-top: 10px;
 }
 
-
 /* video */
-
-
 
 /* CONTENT*/
 
-/* FOOTER */
+/* ==========================
+   FOOTER
+========================== */
 
 .footer {
-    display: flex;
-    height: 410px;
-    border-top: 1px solid rgb(201, 201, 201);
-    margin-top: 80px;
-    text-align: justify;
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 85px 0 25px;
+    margin-top: 0;
+    background: #202320;
+    color: #ffffff;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: left;
+    font-family: "Montserrat", sans-serif;
 }
 
 .footer .container {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    height: 100%;
+    width: 100%;
+    height: auto;
 }
 
-.footer .container h5 {
-    text-align: center;
-    margin: 80px 0px 20px 0px;
+/* MAIN GRID */
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 65px;
 }
 
-.social-ico {
+/* LOGO */
+
+.footer-logo {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin-bottom: 25px;
+    transition: color 0.25s ease;
+}
+
+.footer-logo:hover {
+    color: #ffffff;
+}
+
+.footer-logo span {
+    color: #9baa8c;
+}
+
+/* ABOUT */
+
+.footer-description {
+    max-width: 330px;
+    color: #aeb4ac;
+    font-size: 13px;
+    line-height: 1.9;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+
+.footer-motto {
+    margin-top: 25px;
+    margin-bottom: 0;
+    color: #9baa8c;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    line-height: 1.7;
+}
+
+/* COLUMNS */
+
+.footer-column {
+    min-width: 0;
+}
+
+.footer-column h5 {
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-align: left;
+    margin: 0 0 27px 0;
+}
+
+/* LISTS */
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    color: #aeb4ac;
+    font-size: 12px;
+    line-height: 2.5;
+    font-weight: 400;
+}
+
+.footer-column a {
+    color: #aeb4ac;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.footer-column a:hover {
+    color: #ffffff;
+}
+
+/* CONTACT */
+
+.contact-item {
+    margin-bottom: 20px;
+}
+
+.contact-item:last-child {
+    margin-bottom: 0;
+}
+
+.contact-label {
+    display: block;
+    color: #9baa8c;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+
+.contact-item p {
+    color: #aeb4ac;
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* SOCIAL MEDIA */
+
+.footer-social {
     display: flex;
-    justify-content: flex-end;
-    height: 100%;
-    list-style-type: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 13px;
 }
 
-.social-ico li {
-    margin-left: 15px;
+.footer-social li {
+    color: #aeb4ac;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    line-height: 1.8;
 }
 
-/* FOOTER */
+/* BOTTOM BAR */
 
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
 
-@media (min-width: 576px) and (max-width: 610px) {
-    .data_collection {
-        font-size: small;
+.footer-copyright,
+.footer-bottom-text {
+    color: #858d84;
+    font-size: 10px;
+    letter-spacing: 0.3px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.footer-top {
+    color: #9baa8c;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.footer-top:hover {
+    color: #ffffff;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 991px) {
+    .footer {
+        padding: 70px 0 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px 35px;
+    }
+
+    .footer-about {
+        grid-column: span 2;
+    }
+
+    .footer-description {
+        max-width: 500px;
     }
 }
 
-@media (min-width: 678px) and (max-width: 1120px) {
-    .data_collection {
-        font-size: small;
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 575px) {
+    .footer {
+        padding: 55px 0 22px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 20px;
+        padding-bottom: 40px;
+    }
+
+    .footer-about {
+        grid-column: span 2;
+    }
+
+    .footer-logo {
+        font-size: 23px;
+        margin-bottom: 20px;
+    }
+
+    .footer-description {
+        font-size: 12px;
+        line-height: 1.9;
+    }
+
+    .footer-motto {
+        font-size: 11px;
+        margin-top: 18px;
+    }
+
+    .footer-column h5 {
+        font-size: 10px;
+        letter-spacing: 1px;
+        margin-bottom: 17px;
+    }
+
+    .footer-column li {
+        font-size: 10px;
+        line-height: 2.4;
+    }
+
+    .footer-column a {
+        display: inline-block;
+    }
+
+    .footer-contact {
+        grid-column: span 2;
+    }
+
+    .contact-item {
+        margin-bottom: 17px;
+    }
+
+    .contact-label {
+        font-size: 9px;
+    }
+
+    .contact-item p {
+        font-size: 11px;
+    }
+
+    .footer-social {
+        gap: 15px;
+    }
+
+    .footer-social li {
+        font-size: 10px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding-top: 20px;
+    }
+
+    .footer-copyright,
+    .footer-bottom-text {
+        font-size: 9px;
     }
 }
 
-@media (min-width: 861px) and (max-width: 1012px) {
-    .typewriter h1 {
-        font-size: 2.1em;
-    }
-}
+/* ==========================
+   SMALL MOBILE
+========================== */
 
-@media (min-width: 670px) and (max-width: 860px) {
-    .typewriter h1 {
-        font-size: 1.6em;
+@media (max-width: 360px) {
+    .footer-main {
+        gap: 30px 12px;
     }
-}
 
-@media (min-width: 320px) and (max-width: 669px) {
-    .typewriter h1 {
-        font-size: 1.0em;
+    .footer-column h5 {
+        font-size: 9px;
+        letter-spacing: 0.7px;
+    }
+
+    .footer-column li {
+        font-size: 9px;
+    }
+
+    .footer-description {
+        font-size: 11px;
     }
 }
