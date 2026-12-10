@@ -50,10 +50,14 @@ html {
     letter-spacing: 0.2em;
 }
 
+h1 img {
+    margin-top: -12px;
+}
+
 .typewriter h1 {
     font-size: 2.5em;
     overflow: hidden;
-    border-right: 0.15em solid azure;
+    border-right: 0.15em solid #fff0e3;
     white-space: nowrap;
     margin: 0 auto;
     letter-spacing: 0.1em;
@@ -77,12 +81,12 @@ html {
     }
 
     50% {
-        border-color: azure;
+        border-color: #fff0e3;
     }
 }
 
 .welcome {
-    color: azure;
+    color: #fff0e3;
     text-align: center;
     z-index: 1;
 }
@@ -101,7 +105,7 @@ html {
     width: 35px;
     height: 60px;
     box-sizing: border-box;
-    border: 3px solid #ffffff;
+    border: 3px solid #fff0e3;
     border-radius: 23px;
 }
 
@@ -113,18 +117,18 @@ html {
     width: 8px;
     height: 8px;
     margin: -4px 0 0 -4px;
-    background: #ffffff;
+    background: #fff0e3;
     border-radius: 50%;
 }
 
 .mouse-position a:hover .mouse-buttom {
-    background: #ff7300;
+    background: #a7490a;
     top: 30%;
 }
 
 .section-title {
     width: 95%;
-    background-color: #f6f8fa;
+    background-color: #fff0e3;
     border-left: 50px solid #e7077bf5;
     margin: 10px 0px 50px 0px;
 }
