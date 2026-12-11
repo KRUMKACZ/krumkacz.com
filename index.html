@@ -3,11 +3,26 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>TUTEJSZY</title>
+        <title>Tutejszy — ręcznie wykonane wyroby skórzane | Iława</title>
         <meta name="description" content="Tutejszy.com — pracownia rzemieślnicza z Iławy, ręcznie wykonywane wyroby skórzane." />
+        <link rel="canonical" href="https://tutejszy.com/" />
+        <meta name="theme-color" content="#202320" />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="pl_PL" />
+        <meta property="og:site_name" content="Tutejszy" />
+        <meta property="og:title" content="Tutejszy — ręcznie wykonane wyroby skórzane" />
+        <meta property="og:description" content="Niewielka pracownia rzemieślnicza z Iławy. Ręcznie wykonane. Z pasją. Na lata." />
+        <meta property="og:url" content="https://tutejszy.com/" />
+        <meta property="og:image" content="https://tutejszy.com/assets/images/header.webp" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="preload" as="image" href="assets/images/header.webp" />
+        <script type="application/ld+json">
+        {"@context":"https://schema.org","@type":"Organization","name":"Tutejszy","url":"https://tutejszy.com/","email":"tutejszy.md@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Iława","postalCode":"14-200","addressCountry":"PL"}}
+        </script>
         <link
-            href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap"
             rel="stylesheet"
         />
         <link
@@ -16,12 +31,12 @@
             integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp"
             crossorigin="anonymous"
         />
-        <link href="assets/css/variables.css" rel="stylesheet" />
-        <link href="assets/css/index.css" rel="stylesheet" type="text/css" />
-        <link href="assets/css/menu.css" rel="stylesheet" type="text/css" />
-        <link href="assets/css/footer.css" rel="stylesheet" />
-        <link href="assets/css/responsive.css" rel="stylesheet" />
-        <script src="assets/js/index.js" defer></script>
+        <link href="assets/css/variables.css?v=2" rel="stylesheet" />
+        <link href="assets/css/index.css?v=2" rel="stylesheet" type="text/css" />
+        <link href="assets/css/menu.css?v=2" rel="stylesheet" type="text/css" />
+        <link href="assets/css/footer.css?v=2" rel="stylesheet" />
+        <link href="assets/css/responsive.css?v=2" rel="stylesheet" />
+        <script src="assets/js/index.js?v=2" defer></script>
         <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
     </head>
 
@@ -45,12 +60,12 @@
 
             <div id="home" class="banner-full">
                 <div class="welcome">
-                    <div class="typewriter">
-                        <h1>
-                            CZEŚĆ! WITAMY NA
-                            <img src="assets/images/tutejszy-logo-v2-40.png" alt="" width="40" height="40" />
-                            TUTEJSZY.COM
-                        </h1>
+                    <div class="hero-copy">
+                        <img class="hero-mark" src="assets/images/tutejszy-logo-v2-40.png" alt="" width="40" height="40" />
+                        <p class="hero-eyebrow">PRACOWNIA RZEMIEŚLNICZA · IŁAWA</p>
+                        <h1>TUTEJSZY<span>.COM</span></h1>
+                        <p class="hero-tagline">Ręcznie wykonane. Z pasją. Na lata.</p>
+                        <a class="hero-link" href="#featured-collection">Zobacz kolekcję</a>
                     </div>
                 </div>
 
@@ -66,12 +81,17 @@
 
         <main class="content">
             <section id="oders" class="info">
-                <h2 class="h3">AKTUALNY CZAS REALIZACJI NOWYCH ZAMÓWIEŃ WYNOSI 4–6 TYGODNI</h2>
+                <div class="order-copy">
+                    <p class="section-kicker">NA INDYWIDUALNE ZAMÓWIENIE</p>
+                    <h2>Tworzymy z myślą o Tobie.</h2>
+                    <p>Aktualny czas realizacji nowych zamówień: 4–6 tygodni.</p>
+                    <a class="order-link" href="mailto:tutejszy.md@gmail.com">Skontaktuj się z pracownią</a>
+                </div>
             </section>
 
             <section id="featured-collection" class="featured-collection">
-                <h2 class="h5">WYBRANA KOLEKCJA</h2>
-                <small>NAJWYŻSZA JAKOŚĆ</small>
+                <p class="section-kicker">RĘCZNE RZEMIOSŁO</p>
+                <h2>Wybrana kolekcja</h2>
 
                 <div class="gallery">
                     <div class="container-fluid gallery-padding">
@@ -151,9 +171,9 @@
             </section>
 
             <section class="video">
-                <h2 class="h5" style="visibility: hidden">WIDEO</h2>
+                <h2 class="visually-hidden">Wideo</h2>
                 <div class="video-conteiner">
-                    <video src="assets/video/demo.mp4" autoplay muted loop playsinline></video>
+                    <video data-src="assets/video/demo.mp4" muted loop playsinline preload="none" controls></video>
                 </div>
             </section>
         </main>
@@ -201,23 +221,16 @@
                         </div>
 
                         <div class="contact-item">
-                            <span class="contact-label">TELEFON</span>
-                            <p>+48 XXX XXX XXX</p>
+                            <span class="contact-label">E-MAIL</span>
+                            <p><a href="mailto:tutejszy.md@gmail.com">tutejszy.md@gmail.com</a></p>
                         </div>
 
-                        <div class="contact-item">
-                            <span class="contact-label">MEDIA SPOŁECZNOŚCIOWE</span>
-                            <ul class="footer-social">
-                                <li>INST</li>
-                                <li>FACEBOOK</li>
-                                <li>YouTube</li>
-                            </ul>
-                        </div>
+                        
                     </div>
                 </div>
 
                 <div class="footer-bottom">
-                    <div id="year" class="footer-copyright"></div>
+                    <div id="year" class="footer-copyright">© TUTEJSZY 2019</div>
 
                     <div class="footer-bottom-text">Wykonane z pasją i dbałością o każdy szczegół.</div>
 
@@ -226,12 +239,7 @@
             </div>
         </footer>
 
-        <script
-            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-qKXV1j0HvMUeCBQ+QVp7JcfGl760yU08IQ+GpUo5hlbpg51QRiuqHAJz8+BrxE/N"
-            crossorigin="anonymous"
-        ></script>
-        <script src="assets/js/data-gallery.js"></script>
-        <script src="assets/js/year.js"></script>
+        <script src="assets/js/data-gallery.js?v=2"></script>
+        <script src="assets/js/year.js?v=2"></script>
     </body>
 </html>

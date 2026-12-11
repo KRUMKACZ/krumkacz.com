@@ -28,7 +28,8 @@ html {
     background-position: center;
     background-size: cover;
     position: relative;
-    min-height: 110vh;
+    min-height: 100vh;
+    min-height: 100svh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -40,49 +41,10 @@ html {
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url(../images/mask.png);
-    /* background: rgba(29, 38, 45, 0.5);*/
+    background: linear-gradient(rgba(32, 35, 32, .42), rgba(32, 35, 32, .60));
+    pointer-events: none;
+
     content: "";
-}
-
-/* Typewriter */
-.typewriter {
-    letter-spacing: 0.2em;
-}
-
-.typewriter h1 img {
-    margin-top: -12px;
-}
-
-.typewriter h1 {
-    font-size: 2.5em;
-    overflow: hidden;
-    border-right: 0.15em solid var(--color-brand);
-    white-space: nowrap;
-    margin: 0 auto;
-    letter-spacing: 0.1em;
-    animation: typing 3s steps(35, end), caret 0.6s step-end infinite;
-}
-
-@keyframes typing {
-    from {
-        width: 0;
-    }
-
-    to {
-        width: 100%;
-    }
-}
-
-@keyframes caret {
-    from,
-    to {
-        border-color: transparent;
-    }
-
-    50% {
-        border-color: var(--color-brand);
-    }
 }
 
 .welcome {
@@ -93,13 +55,15 @@ html {
 
 .mouse-position {
     position: absolute;
-    min-height: 110vh;
+    min-height: 100vh;
     display: flex;
     align-items: flex-end;
-    padding-bottom: 120px;
+    padding-bottom: 35px;
+    pointer-events: none;
 }
 
 .mouse {
+    pointer-events: auto;
     position: relative;
     display: block;
     width: 35px;
@@ -144,8 +108,10 @@ html {
     justify-content: center;
     align-items: center;
     text-align: center;
-    border-bottom: 1px solid black;
-    height: 250px;
+    border-bottom: 1px solid #e1ddd5;
+    min-height: 250px;
+    padding: 55px 20px;
+    background: #f5f6f3;
 }
 
 /* time - oders */
@@ -234,7 +200,7 @@ html {
 
 /* video */
 .video-conteiner {
-    height: 600px;
+    max-height: 600px;
     overflow: hidden;
     margin-top: 10px;
 }
@@ -246,3 +212,21 @@ html {
 
 .gallery__item:focus-visible { outline: 3px solid var(--color-brand); outline-offset: -3px; }
 .gallery__item { cursor: pointer; }
+
+/* Editorial brand presentation */
+.hero-copy { padding: 24px; }
+.hero-mark { margin-bottom: 24px; }
+.hero-eyebrow, .section-kicker { font-size: .75rem; font-weight: 600; letter-spacing: .16em; }
+.hero-copy h1 { font-size: clamp(2rem, 7vw, 5rem); font-weight: 500; letter-spacing: .06em; margin: 0; overflow-wrap: anywhere; }
+.hero-copy h1 span { font-weight: 300; }
+.hero-tagline { font-size: clamp(1rem, 2vw, 1.25rem); margin: 18px 0 30px; }
+.hero-link, .order-link { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 25px; text-decoration: none; font-weight: 500; transition: background .2s, color .2s; }
+.hero-link { border: 1px solid var(--color-brand); color: var(--color-brand); }
+.hero-link:hover { background: var(--color-brand); color: var(--color-footer-bg); }
+.order-copy { max-width: 720px; }
+.section-kicker { color: #59645a; }
+.order-copy h2, .featured-collection h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 500; }
+.order-link { background: var(--color-footer-bg); color: var(--color-white); }
+.order-link:hover { background: #394139; color: var(--color-white); }
+.video-conteiner video { display: block; width: 100%; max-height: 600px; object-fit: cover; background: var(--color-footer-bg); }
+a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
