@@ -2,9 +2,9 @@
 <html lang="pl">
     <head>
         <meta charset="UTF-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>TUTEJSZY</title>
+        <meta name="description" content="Tutejszy.com — pracownia rzemieślnicza z Iławy, ręcznie wykonywane wyroby skórzane." />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
             href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500&display=swap"
@@ -16,10 +16,13 @@
             integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp"
             crossorigin="anonymous"
         />
+        <link href="assets/css/variables.css" rel="stylesheet" />
         <link href="assets/css/index.css" rel="stylesheet" type="text/css" />
         <link href="assets/css/menu.css" rel="stylesheet" type="text/css" />
-        <script src="assets/js/index.js"></script>
-        <link rel="shortcut icon" type="image/png" href="favicon.ico" />
+        <link href="assets/css/footer.css" rel="stylesheet" />
+        <link href="assets/css/responsive.css" rel="stylesheet" />
+        <script src="assets/js/index.js" defer></script>
+        <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
     </head>
 
     <body>
@@ -27,8 +30,9 @@
             <div class="navigation-fixed-top">
                 <div class="border-wrap">
                     <div class="container">
-                        <nav class="nav">
-                            <ul class="navbar">
+                        <nav class="nav" aria-label="Nawigacja główna">
+                            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">MENU ☰</button>
+                            <ul class="navbar" id="main-navigation">
                                 <li class="item-nav"><a href="#home">STRONA GŁÓWNA</a></li>
                                 <li class="item-nav"><a href="#oders">ZAMÓWIENIA</a></li>
                                 <li class="item-nav"><a href="#featured-collection">KOLEKCJA</a></li>
@@ -44,14 +48,14 @@
                     <div class="typewriter">
                         <h1>
                             CZEŚĆ! WITAMY NA
-                            <img src="assets/images/tutejszy-logo-v2-40.png" alt="TUTEJSZY" />
+                            <img src="assets/images/tutejszy-logo-v2-40.png" alt="" width="40" height="40" />
                             TUTEJSZY.COM
                         </h1>
                     </div>
                 </div>
 
                 <div class="mouse-position">
-                    <a class="scroll" href="#oders">
+                    <a class="scroll" href="#oders" aria-label="Przejdź do zamówień">
                         <div class="mouse">
                             <div class="mouse-buttom"></div>
                         </div>
@@ -62,44 +66,44 @@
 
         <main class="content">
             <section id="oders" class="info">
-                <h3>AKTUALNY CZAS REALIZACJI NOWYCH ZAMÓWIEŃ WYNOSI 4–6 TYGODNI</h3>
+                <h2 class="h3">AKTUALNY CZAS REALIZACJI NOWYCH ZAMÓWIEŃ WYNOSI 4–6 TYGODNI</h2>
             </section>
 
             <section id="featured-collection" class="featured-collection">
-                <h5>WYBRANA KOLEKCJA</h5>
+                <h2 class="h5">WYBRANA KOLEKCJA</h2>
                 <small>NAJWYŻSZA JAKOŚĆ</small>
 
                 <div class="gallery">
                     <div class="container-fluid gallery-padding">
-                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4">
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4">
                             <div class="col">
                                 <div class="gallery__block">
-                                    <figure class="gallery__item" data-itemid="0">
-                                        <img src="assets/images/gallery/1.webp" class="gallery__img" alt="Zdjęcie 1" />
+                                    <figure class="gallery__item" tabindex="0" role="button" aria-expanded="false" data-itemid="0">
+                                        <img src="assets/images/gallery/1.webp" class="gallery__img" loading="lazy" decoding="async" alt="Zdjęcie 1" />
                                     </figure>
                                     <div class="data_collection"></div>
                                 </div>
                             </div>
                             <div class="col">
                                 <div class="gallery__block">
-                                    <figure class="gallery__item" data-itemid="1">
-                                        <img src="assets/images/gallery/2.webp" class="gallery__img" alt="Zdjęcie 2" />
+                                    <figure class="gallery__item" tabindex="0" role="button" aria-expanded="false" data-itemid="1">
+                                        <img src="assets/images/gallery/2.webp" class="gallery__img" loading="lazy" decoding="async" alt="Zdjęcie 2" />
                                     </figure>
                                     <div class="data_collection"></div>
                                 </div>
                             </div>
                             <div class="col">
                                 <div class="gallery__block">
-                                    <figure class="gallery__item" data-itemid="2">
-                                        <img src="assets/images/gallery/3.webp" class="gallery__img" alt="Zdjęcie 3" />
+                                    <figure class="gallery__item" tabindex="0" role="button" aria-expanded="false" data-itemid="2">
+                                        <img src="assets/images/gallery/3.webp" class="gallery__img" loading="lazy" decoding="async" alt="Zdjęcie 3" />
                                     </figure>
                                     <div class="data_collection"></div>
                                 </div>
                             </div>
                             <div class="col">
                                 <div class="gallery__block">
-                                    <figure class="gallery__item" data-itemid="3">
-                                        <img src="assets/images/gallery/4.webp" class="gallery__img" alt="Zdjęcie 4" />
+                                    <figure class="gallery__item" tabindex="0" role="button" aria-expanded="false" data-itemid="3">
+                                        <img src="assets/images/gallery/4.webp" class="gallery__img" loading="lazy" decoding="async" alt="Zdjęcie 4" />
                                     </figure>
                                     <div class="data_collection"></div>
                                 </div>
@@ -108,35 +112,35 @@
                     </div>
 
                     <div class="container-fluid gallery-padding">
-                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4">
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4">
                             <div class="col">
                                 <div class="gallery__block">
-                                    <figure class="gallery__item" data-itemid="4">
-                                        <img src="assets/images/gallery/5.webp" class="gallery__img" alt="Zdjęcie 5" />
+                                    <figure class="gallery__item" tabindex="0" role="button" aria-expanded="false" data-itemid="4">
+                                        <img src="assets/images/gallery/5.webp" class="gallery__img" loading="lazy" decoding="async" alt="Zdjęcie 5" />
                                     </figure>
                                     <div class="data_collection"></div>
                                 </div>
                             </div>
                             <div class="col">
                                 <div class="gallery__block">
-                                    <figure class="gallery__item" data-itemid="5">
-                                        <img src="assets/images/gallery/6.webp" class="gallery__img" alt="Zdjęcie 6" />
+                                    <figure class="gallery__item" tabindex="0" role="button" aria-expanded="false" data-itemid="5">
+                                        <img src="assets/images/gallery/6.webp" class="gallery__img" loading="lazy" decoding="async" alt="Zdjęcie 6" />
                                     </figure>
                                     <div class="data_collection"></div>
                                 </div>
                             </div>
                             <div class="col">
                                 <div class="gallery__block">
-                                    <figure class="gallery__item" data-itemid="6">
-                                        <img src="assets/images/gallery/7.webp" class="gallery__img" alt="Zdjęcie 7" />
+                                    <figure class="gallery__item" tabindex="0" role="button" aria-expanded="false" data-itemid="6">
+                                        <img src="assets/images/gallery/7.webp" class="gallery__img" loading="lazy" decoding="async" alt="Zdjęcie 7" />
                                     </figure>
                                     <div class="data_collection"></div>
                                 </div>
                             </div>
                             <div class="col">
                                 <div class="gallery__block">
-                                    <figure class="gallery__item" data-itemid="7">
-                                        <img src="assets/images/gallery/8.webp" class="gallery__img" alt="Zdjęcie 8" />
+                                    <figure class="gallery__item" tabindex="0" role="button" aria-expanded="false" data-itemid="7">
+                                        <img src="assets/images/gallery/8.webp" class="gallery__img" loading="lazy" decoding="async" alt="Zdjęcie 8" />
                                     </figure>
                                     <div class="data_collection"></div>
                                 </div>
@@ -147,9 +151,9 @@
             </section>
 
             <section class="video">
-                <h5 style="visibility: hidden">WIDEO</h5>
+                <h2 class="h5" style="visibility: hidden">WIDEO</h2>
                 <div class="video-conteiner">
-                    <video src="assets/video/demo.mp4" autoplay muted loop></video>
+                    <video src="assets/video/demo.mp4" autoplay muted loop playsinline></video>
                 </div>
             </section>
         </main>
