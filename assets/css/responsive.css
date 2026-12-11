@@ -1,0 +1,161 @@
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 991px) {
+    .footer {
+        padding: 70px 0 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px 35px;
+    }
+
+    .footer-about {
+        grid-column: span 2;
+    }
+
+    .footer-description {
+        max-width: 500px;
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 575px) {
+    .footer {
+        padding: 55px 0 22px;
+    }
+
+    .footer-main {
+        gap: 35px 20px;
+        padding-bottom: 40px;
+    }
+
+
+    .footer-logo {
+        font-size: 23px;
+        margin-bottom: 20px;
+    }
+
+    .footer-description {
+        font-size: 12px;
+    }
+
+    .footer-motto {
+        font-size: 11px;
+        margin-top: 18px;
+    }
+
+    .footer-column h5 {
+        font-size: 10px;
+        letter-spacing: 1px;
+        margin-bottom: 17px;
+    }
+
+    .footer-column li {
+        font-size: 10px;
+        line-height: 2.4;
+    }
+
+    .footer-column a {
+        display: inline-block;
+    }
+
+    .footer-contact {
+        grid-column: span 2;
+    }
+
+    .contact-item {
+        margin-bottom: 17px;
+    }
+
+    .contact-label {
+        font-size: 9px;
+    }
+
+    .contact-item p {
+        font-size: 11px;
+    }
+
+    .footer-social {
+        gap: 15px;
+    }
+
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding-top: 20px;
+    }
+
+    .footer-copyright,
+    .footer-bottom-text {
+        font-size: 9px;
+    }
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width: 360px) {
+    .footer-main {
+        gap: 30px 12px;
+    }
+
+    .footer-column h5 {
+        font-size: 9px;
+        letter-spacing: 0.7px;
+    }
+
+    .footer-column li {
+        font-size: 9px;
+    }
+
+    .footer-description {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 991px) {
+    :root { --nav-height: 64px; }
+    html { scroll-padding-top: 70px; }
+    .navigation-fixed-top .nav { display: flex; flex-direction: column; align-items: flex-end; }
+    .menu-toggle { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin: 10px 0; padding: 0 15px; border: 1px solid currentColor; border-radius: 3px; background: transparent; color: var(--color-brand); }
+    .navigation-transparent .menu-toggle { color: var(--color-nav-scrolled); }
+    .navigation-fixed-top .navbar { display: none; height: auto; width: 100%; flex-direction: column; align-items: stretch; padding-bottom: 12px; }
+    .navigation-fixed-top .navbar.is-open { display: flex; }
+    .navigation-fixed-top .navbar li { padding: 0; }
+    .navigation-fixed-top .navbar a { display: block; padding: 12px; }
+    .banner-full { min-height: 100vh; min-height: 100svh; padding: 80px 20px; }
+    .welcome { max-width: 100%; }
+    .typewriter h1 { font-size: clamp(1.25rem, 4vw, 2.5rem); white-space: normal; overflow: visible; border: 0; animation: none; }
+    .typewriter h1 img { width: 32px; height: 32px; margin-top: -5px; }
+    .mouse-position { min-height: 0; bottom: 25px; padding: 0; }
+    .gallery-padding { padding: 0 24px 24px; }
+    .gallery .row { row-gap: 24px; }
+    .info { height: auto; min-height: 200px; padding: 35px 20px; }
+    .video-conteiner { height: auto; }
+    .video-conteiner video { display: block; width: 100%; height: auto; }
+}
+@media (max-width: 575px) {
+    .gallery-padding { padding: 0 16px 16px; }
+    .gallery .row { row-gap: 16px; }
+    .featured-collection { margin-top: 60px; }
+    .gallery { margin-top: 35px; }
+}
+@media (hover: none) {
+    .gallery__block:not(.is-open):hover .data_collection { opacity: 0; transform: translateY(0); }
+    .gallery__block:not(.is-open):hover .gallery__item img { transform: none; }
+    .gallery__block:not(.is-open):hover .gallery__item::after { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .typewriter h1 { animation: none; border-color: transparent; }
+    .gallery__block, .gallery__item, .gallery__item img, .data_collection, .navigation-fixed-top { transition: none !important; }
+}
