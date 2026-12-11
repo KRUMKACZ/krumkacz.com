@@ -1,5 +1,5 @@
 body {
-    font-family: 'Montserrat', sans-serif;
+    font-family: var(--font-main);
     font-size: 1rem;
     min-height: 100vh;
     margin: 0;
@@ -8,7 +8,6 @@ body {
     flex-direction: column;
     justify-content: space-between;
     font-weight: 300;
-
 }
 
 html {
@@ -18,11 +17,10 @@ html {
 }
 
 .container {
-    max-width: 1440px;
+    max-width: var(--container-max-width);
     width: 100%;
     margin: 0 auto;
 }
-
 
 /* MAIN BLOCK*/
 .banner-full {
@@ -44,50 +42,51 @@ html {
     height: 100%;
     background-image: url(../images/mask.png);
     /* background: rgba(29, 38, 45, 0.5);*/
-    content: '';
+    content: "";
 }
 
 /* Typewriter */
 .typewriter {
-    letter-spacing: .20em;
+    letter-spacing: 0.2em;
+}
+
+.typewriter h1 img {
+    margin-top: -12px;
 }
 
 .typewriter h1 {
     font-size: 2.5em;
     overflow: hidden;
-    border-right: .15em solid azure;
+    border-right: 0.15em solid var(--color-brand);
     white-space: nowrap;
     margin: 0 auto;
-    letter-spacing: .10em;
-    animation:
-        typing 3s steps(35, end),
-        caret .6s step-end infinite;
+    letter-spacing: 0.1em;
+    animation: typing 3s steps(35, end), caret 0.6s step-end infinite;
 }
 
 @keyframes typing {
     from {
-        width: 0
+        width: 0;
     }
 
     to {
-        width: 100%
+        width: 100%;
     }
 }
 
 @keyframes caret {
-
     from,
     to {
-        border-color: transparent
+        border-color: transparent;
     }
 
     50% {
-        border-color: azure
+        border-color: var(--color-brand);
     }
 }
 
 .welcome {
-    color: azure;
+    color: var(--color-brand);
     text-align: center;
     z-index: 1;
 }
@@ -106,7 +105,7 @@ html {
     width: 35px;
     height: 60px;
     box-sizing: border-box;
-    border: 3px solid #ffffff;
+    border: 3px solid var(--color-brand);
     border-radius: 23px;
 }
 
@@ -118,29 +117,18 @@ html {
     width: 8px;
     height: 8px;
     margin: -4px 0 0 -4px;
-    background: #ffffff;
+    background: var(--color-brand);
     border-radius: 50%;
 }
 
 .mouse-position a:hover .mouse-buttom {
-    background: #e7077bf5;
+    background: var(--color-scroll-accent);
     top: 30%;
 }
 
-.section-title {
-    width: 95%;
-    background-color: #F6F8FA;
-    border-left: 50px solid #e7077bf5;
-    margin: 10px 0px 50px 0px;
-}
 
-.section-title h2 {
-    height: 29px;
-    padding: 10px 0px 40px 20px;
-}
 
 /* MAIN BLOCK*/
-
 
 /* CONTENT*/
 
@@ -162,7 +150,6 @@ html {
 
 /* time - oders */
 
-
 /* featured - collection */
 
 .featured-collection {
@@ -172,13 +159,9 @@ html {
     margin: 100px 0px 40px 0px;
 }
 
-.featured-collection h4 {
-    justify-content: center;
-    align-items: center;
-}
+
 
 /* featured - collection */
-
 
 /* gallery */
 
@@ -212,7 +195,7 @@ html {
     transition: 1s;
 }
 
-.gallery__block:hover .gallery__item::after {
+.gallery__block:is(:hover, :focus-within, .is-open) .gallery__item::after {
     display: block;
     content: "";
     width: 100%;
@@ -226,13 +209,12 @@ html {
     transition: 1s;
 }
 
-.gallery__block:hover .gallery__item img {
-    transition: 1s;
+.gallery__block:is(:hover, :focus-within, .is-open) .gallery__item img {
     transform: scale(1.1);
 }
 
 .data_collection {
-    transform: translateY(0%);
+    transform: translateY(0);
     bottom: 0;
     left: 0;
     position: absolute;
@@ -240,16 +222,15 @@ html {
     opacity: 0;
 }
 
-.gallery__block:hover .data_collection {
-
+.gallery__block:is(:hover, :focus-within, .is-open) .data_collection {
     color: white;
     transition: 1s;
+    transform: translateY(var(--gallery-offset, 0px));
     opacity: 1;
     z-index: 1;
 }
 
 /* gallery */
-
 
 /* video */
 .video-conteiner {
@@ -258,20 +239,10 @@ html {
     margin-top: 10px;
 }
 
-
 /* video */
-
-
 
 /* CONTENT*/
 
-/* FOOTER */
 
-.footer {
-    display: flex;
-    height: 610px;
-    border-top: 1px solid rgb(201, 201, 201);
-    margin-top: 40px;
-}
-
-/* FOOTER */
+.gallery__item:focus-visible { outline: 3px solid var(--color-brand); outline-offset: -3px; }
+.gallery__item { cursor: pointer; }

@@ -16,12 +16,12 @@ const blocks = [
         material: 'Genuine Leather',
         manufacturer: 'Polish - Krumkacz',
         subtitle: 'HandMade',
-        price: '150',
+        price: '870',
         waluta: 'PLN'
     },
     {
         id: '2',
-        name: 'Classic 2',
+        name: 'Classic 3',
         size: '45 x 25 x 23',
         material: 'Genuine Leather',
         manufacturer: 'Polish - Krumkacz',
@@ -81,35 +81,61 @@ const blocks = [
     }
 ]
 
-// Изменение размера блока с катинками галереи
 
-let gallery = document.querySelector('.gallery');
-let galleryBlock = document.querySelector('.gallery__block');
-let dataCollection = document.querySelectorAll('.data_collection');
-let sizeGalleryBlock = galleryBlock.clientHeight; // Определяем размер блока с картинкой при загрузке
-console.log("Высота блока при загрузке страницы: " + sizeGalleryBlock);
-window.onresize = myScript;
-
-function myScript() {
-    sizeGalleryBlock = galleryBlock.clientHeight;
-}
-
-gallery.addEventListener("mouseover", (event) => {
-
-    if (event.target.classList.contains('gallery__item')) {
-        let indexClickBlock = event.target.dataset.itemid;
-        console.log("Индекс: " + indexClickBlock);
-        dataCollection[indexClickBlock].innerHTML = `
-        <div class='name'><b>NAME: </b>${blocks[indexClickBlock].name}</div>
-        <div class='size'><b>SIZE: </b>${blocks[indexClickBlock].size}</div>
-        <div class='material'><b>MATERIAL: </b>${blocks[indexClickBlock].material}</div>
-        <div class='manufacturer'><b>BRANDNAME: </b>${blocks[indexClickBlock].manufacturer}</div>
-        <div class='subtitle'><b>Description: </b>${blocks[indexClickBlock].subtitle}</div>
-        <div class='price'><b>PRICE: </b>${blocks[indexClickBlock].price} ${blocks[indexClickBlock].waluta}</div>
-        `;
-        dataCollection[indexClickBlock].style.transform = `translateY(-${sizeGalleryBlock * 0.5}px)`;
+const galleryItems = document.querySelectorAll(".gallery__item");
+const galleryCards = [];
+galleryItems.forEach((item) => {
+    const data = blocks.find((block) => block.id === item.dataset.itemid);
+    const card = item.closest(".gallery__block");
+    const details = card?.querySelector(".data_collection");
+    if (!data || !details) return;
+    details.id = "product-details-" + data.id;
+    item.setAttribute("aria-controls", details.id);
+    item.setAttribute("aria-label", data.name);
+    const fields = [
+        ["name", "NAME: ", data.name],
+        ["size", "SIZE: ", data.size],
+        ["material", "MATERIAL: ", data.material],
+        ["manufacturer", "BRANDNAME: ", data.manufacturer],
+        ["subtitle", "Description: ", data.subtitle],
+        ["price", "PRICE: ", data.price + " " + data.waluta]
+    ];
+    fields.forEach(([className, label, value]) => {
+        const row = document.createElement("div");
+        row.className = className;
+        const bold = document.createElement("b");
+        bold.textContent = label;
+        row.append(bold, document.createTextNode(value));
+        details.append(row);
+    });
+    const setOpen = (open) => {
+        card.classList.toggle("is-open", open);
+        item.setAttribute("aria-expanded", String(open));
+    };
+    galleryCards.push({ card, setOpen });
+    const activate = () => {
+        const open = !card.classList.contains("is-open");
+        galleryCards.forEach((entry) => entry.setOpen(false));
+        setOpen(open);
+    };
+    item.addEventListener("click", activate);
+    item.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            activate();
+        } else if (event.key === "Escape") {
+            setOpen(false);
+            item.blur();
+        }
+    });
+    const measure = () => {
+        const offset = Math.min(card.clientHeight * 0.4, Math.max(0, card.clientHeight - details.offsetHeight));
+        card.style.setProperty("--gallery-offset", "-" + offset + "px");
+    };
+    if ("ResizeObserver" in window) {
+        const observer = new ResizeObserver(measure);
+        observer.observe(card);
+        observer.observe(details);
     }
-
+    measure();
 });
-
-// Изменение размера блока с катинками
