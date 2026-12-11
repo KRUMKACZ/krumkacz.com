@@ -190,3 +190,5 @@
     color: var(--color-white);
 }
 
+
+.footer-contact a { overflow-wrap: anywhere; }

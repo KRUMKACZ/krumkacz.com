@@ -22,7 +22,34 @@
             toggle.focus();
         }
     });
-    window.matchMedia("(min-width: 992px)").addEventListener("change", () => setOpen(false));
+    const media = window.matchMedia("(min-width: 992px)");
+    const closeMenu = () => setOpen(false);
+    if (typeof media.addEventListener === "function") media.addEventListener("change", closeMenu);
+    else if (typeof media.addListener === "function") media.addListener(closeMenu);
     window.addEventListener("scroll", sync, { passive: true });
     sync();
+})();
+
+(() => {
+    const video = document.querySelector("video[data-src]");
+    if (!video) return;
+    const load = () => {
+        if (!video.dataset.src) return;
+        video.src = video.dataset.src;
+        delete video.dataset.src;
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+            !(navigator.connection && navigator.connection.saveData)) {
+            video.play().catch(() => {});
+        }
+    };
+    video.addEventListener("pointerdown", load, { once: true });
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+            if (entries.some((entry) => entry.isIntersecting)) {
+                load();
+                observer.disconnect();
+            }
+        }, { rootMargin: "150px" });
+        observer.observe(video);
+    } else load();
 })();

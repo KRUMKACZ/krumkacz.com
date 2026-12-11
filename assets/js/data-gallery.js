@@ -4,7 +4,7 @@ const blocks = [
         name: 'Classic',
         size: '43 x 47 x 10',
         material: 'Genuine Leather',
-        manufacturer: 'Polish - Krumkacz',
+        manufacturer: 'Tutejszy',
         subtitle: 'HandMade',
         price: '150',
         waluta: 'PLN'
@@ -14,7 +14,7 @@ const blocks = [
         name: 'Classic 2',
         size: '45 x 25 x 23',
         material: 'Genuine Leather',
-        manufacturer: 'Polish - Krumkacz',
+        manufacturer: 'Tutejszy',
         subtitle: 'HandMade',
         price: '870',
         waluta: 'PLN'
@@ -24,7 +24,7 @@ const blocks = [
         name: 'Classic 3',
         size: '45 x 25 x 23',
         material: 'Genuine Leather',
-        manufacturer: 'Polish - Krumkacz',
+        manufacturer: 'Tutejszy',
         subtitle: 'HandMade',
         price: '150',
         waluta: 'PLN'
@@ -34,7 +34,7 @@ const blocks = [
         name: 'Classic Shopper',
         size: '45 x 25 x 23',
         material: 'Genuine Leather',
-        manufacturer: 'Polish - Krumkacz',
+        manufacturer: 'Tutejszy',
         subtitle: 'HandMade',
         price: '550',
         waluta: 'PLN'
@@ -44,7 +44,7 @@ const blocks = [
         name: 'Classic Shopper',
         size: '20 x 10 x 5',
         material: 'Genuine Leather',
-        manufacturer: 'Polish - Krumkacz',
+        manufacturer: 'Tutejszy',
         subtitle: 'HandMade',
         price: '550',
         waluta: 'PLN'
@@ -54,7 +54,7 @@ const blocks = [
         name: 'Classic shopper',
         size: '120 x 5 x 0.5',
         material: 'Genuine Leather',
-        manufacturer: 'Polish - Krumkacz',
+        manufacturer: 'Tutejszy',
         subtitle: 'HandMade',
         price: '260',
         waluta: 'PLN'
@@ -64,7 +64,7 @@ const blocks = [
         name: 'Denim belt',
         size: '120 x 5 x 0.5',
         material: 'Genuine Leather',
-        manufacturer: 'Polish - Krumkacz',
+        manufacturer: 'Tutejszy',
         subtitle: 'HandMade',
         price: '260',
         waluta: 'PLN'
@@ -74,7 +74,7 @@ const blocks = [
         name: 'Bag',
         size: '120 x 5 x 0.5',
         material: 'Genuine Leather',
-        manufacturer: 'Polish - Krumkacz',
+        manufacturer: 'Tutejszy',
         subtitle: 'HandMade',
         price: '260',
         waluta: 'PLN'
